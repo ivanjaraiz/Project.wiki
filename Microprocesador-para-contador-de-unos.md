@@ -15,4 +15,12 @@
      * Ruta de datos (datapath).
      * Ruta de control (que le dice al datapath lo que tiene que hacer). 
 ***
+Las rutas de datos (datapaths) se utilizan en las implementaciones de procesadores para realizar cálculos complejos y manipular datos.  
+
+Una ruta de datos consta de elementos combinacionales (desplazadores, multiplexores, ALU ) y secuenciales (registros). 
+
+Disponen de varias entradas de control que permiten escoger el modo  de funcionamiento de los distintos  componentes internos. 
+
+También  pueden tener  salidas de control para señalizar sucesos o resultados parciales de alguno de sus componentes internos. 
+
 
