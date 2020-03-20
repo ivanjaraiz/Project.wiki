@@ -13,4 +13,6 @@
 
 * Separamos nuestro sistema en: 
      * Ruta de datos (datapath).
-     * Ruta de control
+     * Ruta de control (que le dice al datapath lo que tiene que hacer). 
+***
+
