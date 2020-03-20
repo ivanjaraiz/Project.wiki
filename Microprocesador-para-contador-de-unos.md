@@ -4,7 +4,7 @@
 
       * Problema: La complejidad de la máquina  de estados depende exponecialmente del tamaño de datos.
 
-*Solución: separamos el manejo de los datos de la ejecución del algoritmo. 
+* Solución: separamos el manejo de los datos de la ejecución del algoritmo. 
 
       * Tendremos unidades, con un ancho apropiado a los datos, realizando operaciones aritméticos/lógicas, almacenando 
       valores. 
