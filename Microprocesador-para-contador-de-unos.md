@@ -10,3 +10,7 @@
       valores. 
 
       * Tendremos una unidad de control que dependerá del algoritmo a ejecutar, no de los datos. 
+
+* Separamos nuestro sistema en: 
+     * Ruta de datos (datapath).
+     * Ruta de control
