@@ -23,4 +23,18 @@ Disponen de varias entradas de control que permiten escoger el modo  de funciona
 
 También  pueden tener  salidas de control para señalizar sucesos o resultados parciales de alguno de sus componentes internos. 
 
+***
+
+Este es el algoritmo a ejecutar. Vamos a estudiar el diseño de un computador de propósito especifico, capaz de contar el número de unos que hay  en un determinado  numero binario. 
+
+El algoritmo  que realizará será: 
+[REVISAR TRANSPARENCIAS]
+
+La ruta de datos deberá ser capaz de: 
+
+  * Realizar las operaciones: ADD(o INC), AND, SHR
+
+  * Almacenar 4 valores intermedios
+
+  * Detectar si un valor es 0 
 
