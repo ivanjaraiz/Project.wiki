@@ -26,3 +26,26 @@ Si estamos  trabajando con escala de grises, esto podría ser definido as 12 or 
 
       **typedef ap_uint<8> pixel_type;**
 
+Con tipo pixel definido, somo capaces de crear el reset de la estructura stream de video para nuestro interfaz. 
+
+
+  struct video_stream
+  {
+    struct{
+     pixel_type p1;
+     pixel_type p2;
+     pixel_type p3;
+    } data;
+   ap_uint<1> user;
+   ap_uint<1> last;
+  };
+
+Definiendo la estructura habilita a nosotros ser capaces de crear la entrada y salida stream de nuestro modulo HLS. 
+En este ejemplo,  vamos  a ver como podemos leer en pixeles, almacenarlos en un buffer cada dos muestras, y entonces tener la salida del dato.
+
+Mientras este es un ejemplo simple, esto demuestra todas las cosas que necesitas para ser capaz de trabajar los ejemplos mas complejos que se requieren en nuestra apliación. 
+
+
+Vamos a verlo en mas detalle: 
+
+
