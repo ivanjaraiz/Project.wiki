@@ -47,4 +47,7 @@ Mientras este es un ejemplo simple, esto demuestra todas las cosas que necesitas
 
 
 Vamos a verlo en mas detalle: 
+..
+usando  la estructura de video_stream previa creada,  podemos usar esto para las variables de entrada y salida en la llamada de la función. 
 
+Para estar seguros de que esto esta implementado  como interfaces stream AXI, podemos usar HLS pragmas para definir el stream_in y el stream_out como AXI stream. Y tb use un HLS pragma 
