@@ -1,4 +1,5 @@
 Algunas de las herramientas que comparte son:
+
  Monday.com: “Es una plataforma de tableros kanban que permite la visualización de
 este tipo de tableros en distintos formatos. La podemos ver como una alternativa a
 Trello.”
