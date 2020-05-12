@@ -31,3 +31,33 @@ La empresa ha comprado maquinaria, es decir, se espera que genere ventas. Si el 
 
 ***
 Las ventas es el supremo. 
+
+***
+
+Análisis de liquidez. 
+La liquidez es la capacidad de pago para cumplir sus obligaciones de corto plazo para cumplir obligaciones o pasivo a c/p. 
+
+Activo corriente, que son inversiones que se convierten en efectivo. La partida de efectivo o equivalente de efectivo. 
+Frente a esto tenemos un pasivo corriente u obligaciones de corto plazo. (Puede ser deuda financiera, tributaria, comercial, deuda diversa, laboral)
+
+La empresa como puede hacer frente a la obligaciones corrientes. La liquidez es el pulmón de la empresa. EJ: le falta capital para un prestamos que venció, se tendrá que refinanciar. Le falta capital para obligaciones tributarias. Le falta capital para hacer frente a proveedores (comercial), para pagar la nómina, planilla, ect. (laboral). 
+Por ejemplo, a veces hay que refinanciarse unprestamos para pagar planilla, eso no se debe hacer, porque los préstamos hayqu epagarlos. 
+
+Cómo manejamos el capital de trabajo o tesoreria. 
+
+Tesorería, cuentas por cobrar (clientes), inventarios. Convertir esto es sus obligaciones corrientes o c/p. 
+Con el efectivo compramos mercadería o inventarios.   
+
+Rotación de stock: Es decir, tenemos efectivo->mercaderías->crédito(cuentas por cobrar) y estas en efectivo. 
+Este ciclo hay que manejarlo adecuadamente, para que la empresa pueda tener con que solventarlo. 
+
+¿Si la empresa no puede cubrir sus obligaciones? tendra que vender.. Si tiene acciones.. bonos..venderlos a un precio jodido. SI tiene mercaderias, matarlos. Estas decisiones haran que la empresa no genera la rentabilidad deseada. 
+
+RATIOS de liquidez ¿?
+
+Gestión de tesorería, cuentas por cobrar, invetarios. 
+
+Liquidez general.. es decir, activo corriente/pasivo corriente > 1. EJ: L.G=2.5, es decir, por cada obligaciones corrientes, 2.5 para cubrirlo, capacidad de pago. En cambio, si es 0,4 estamos jodidos, por cada obligaciones tengo 0,4 para cubrirlos. 
+Los bancos te exigen que pages porque no has hecho un buen plan financiero. 
+
+***
